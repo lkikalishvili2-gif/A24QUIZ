@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Which A24 Film Are You?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- First Page -->
+  <section id="home-page" class="page active">
+    <div class="home-container">
+      <h1>Which A24 Film Are You?</h1>
+      <p>Click below to discover your cinematic alter ego.</p>
+      <button class="start-btn" onclick="showQuestionPage()">Start the Quiz</button>
+    </div>
+  </section>
+
+  <!-- Question 1 -->
+  <section id="question-page" class="page">
+    <div class="overlay"></div>
+    <div class="question-box">
+      <h2>What kind of weather matches your mood?</h2>
+      <div class="answers">
+        <button onclick="showQuestion2()">Sunny and warm</button>
+        <button onclick="showQuestion2()">Foggy and quiet</button>
+        <button onclick="showQuestion2()">Rainy and nostalgic</button>
+        <button onclick="showQuestion2()">Snowy and cold</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Question 2 -->
+  <section id="question2-page" class="page">
+    <div class="overlay"></div>
+    <div class="question-box">
+      <h2>Which place feels most like home to you?</h2>
+      <div class="answers">
+        <button onclick="showQuestion3()">An old house full of memories</button>
+        <button onclick="showQuestion3()">A quiet beach at night</button>
+        <button onclick="showQuestion3()">A tiny apartment in the city</button>
+        <button onclick="showQuestion3()">A cabin deep in the woods</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Question 3 -->
+  <section id="question3-page" class="page">
+    <div class="overlay"></div>
+    <div class="question-box">
+      <h2>Which object would you keep forever?</h2>
+      <div class="answers">
+        <button onclick="showQuestion4()">An old polaroid photo</button>
+        <button onclick="showQuestion4()">A handwritten letter</button>
+        <button onclick="showQuestion4()">A seashell from the beach</button>
+        <button onclick="showQuestion4()">A strange antique necklace</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Question 4 -->
+  <section id="question4-page" class="page">
+    <div class="overlay"></div>
+    <div class="question-box">
+      <h2>What do you secretly want most?</h2>
+      <div class="answers">
+        <button onclick="showQuestion5()">To understand yourself</button>
+        <button onclick="showQuestion5()">To leave your hometown</button>
+        <button onclick="showQuestion5()">To be truly seen</button>
+        <button onclick="showQuestion5()">To belong somewhere</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Question 5 -->
+  <section id="question5-page" class="page">
+    <div class="overlay"></div>
+    <div class="question-box">
+      <h2>Which time of day feels most like you?</h2>
+      <div class="answers">
+        <button onclick="showQuestion6()">Early morning</button>
+        <button onclick="showQuestion6()">Late afternoon</button>
+        <button onclick="showQuestion6()">Midnight</button>
+        <button onclick="showQuestion6()">Sunrise after no sleep</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Question 6 -->
+  <section id="question6-page" class="page">
+    <div class="overlay"></div>
+    <div class="question-box">
+      <h2>Which fear feels the most real to you?</h2>
+      <div class="answers">
+        <button onclick="showQuestion7()">Being forgotten</button>
+        <button onclick="showQuestion7()">Being alone forever</button>
+        <button onclick="showQuestion7()">Losing control</button>
+        <button onclick="showQuestion7()">Never finding your place</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Question 7 -->
+  <section id="question7-page" class="page">
+    <div class="overlay"></div>
+    <div class="question-box">
+      <h2>What would your friends describe you as?</h2>
+      <div class="answers">
+        <button onclick="showQuestion8()">Creative</button>
+        <button onclick="showQuestion8()">Mysterious</button>
+        <button onclick="showQuestion8()">Sensitive</button>
+        <button onclick="showQuestion8()">Chaotic</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Question 8 -->
+  <section id="question8-page" class="page">
+    <div class="overlay"></div>
+    <div class="question-box">
+      <h2>Which color feels most like your soul?</h2>
+      <div class="answers">
+        <button onclick="showQuestion9()">Dark blue</button>
+        <button onclick="showQuestion9()">Soft pink</button>
+        <button onclick="showQuestion9()">Deep red</button>
+        <button onclick="showQuestion9()">Golden yellow</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Question 9 -->
+  <section id="question9-page" class="page">
+    <div class="overlay"></div>
+    <div class="question-box">
+      <h2>If your life was a movie, what genre would it be?</h2>
+      <div class="answers">
+        <button onclick="showQuestion10()">Coming-of-age drama</button>
+        <button onclick="showQuestion10()">Psychological horror</button>
+        <button onclick="showQuestion10()">Romantic tragedy</button>
+        <button onclick="showQuestion10()">Absurd sci-fi</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Question 10 -->
+  <section id="question10-page" class="page">
+    <div class="overlay"></div>
+    <div class="question-box">
+      <h2>How do you want people to remember you?</h2>
+      <div class="answers">
+        <button onclick="chooseAnswer('Lady Bird')">As someone unforgettable</button>
+        <button onclick="chooseAnswer('Moonlight')">As someone deeply emotional</button>
+        <button onclick="chooseAnswer('Hereditary')">As someone mysterious</button>
+        <button onclick="chooseAnswer('Everything Everywhere All at Once')">As someone completely unique</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Result Page -->
+  <section id="result-page" class="page">
+    <div class="result-container">
+      <h2>Your A24 Film Match Is:</h2>
+      <h1 id="result-title"></h1>
+      <button class="restart-btn" onclick="restartQuiz()">Try Again</button>
+    </div>
+  </section>
+
+  <script>
+    function showQuestionPage() {
+      document.getElementById("home-page").classList.remove("active");
+      document.getElementById("question-page").classList.add("active");
+    }
+
+    function showQuestion2() {
+      document.getElementById("question-page").classList.remove("active");
+      document.getElementById("question2-page").classList.add("active");
+    }
+
+    function showQuestion3() {
+      document.getElementById("question2-page").classList.remove("active");
+      document.getElementById("question3-page").classList.add("active");
+    }
+
+    function showQuestion4() {
+      document.getElementById("question3-page").classList.remove("active");
+      document.getElementById("question4-page").classList.add("active");
+    }
+
+    function showQuestion5() {
+      document.getElementById("question4-page").classList.remove("active");
+      document.getElementById("question5-page").classList.add("active");
+    }
+
+    function showQuestion6() {
+      document.getElementById("question5-page").classList.remove("active");
+      document.getElementById("question6-page").classList.add("active");
+    }
+
+    function showQuestion7() {
+      document.getElementById("question6-page").classList.remove("active");
+      document.getElementById("question7-page").classList.add("active");
+    }
+
+    function showQuestion8() {
+      document.getElementById("question7-page").classList.remove("active");
+      document.getElementById("question8-page").classList.add("active");
+    }
+
+    function showQuestion9() {
+      document.getElementById("question8-page").classList.remove("active");
+      document.getElementById("question9-page").classList.add("active");
+    }
+
+    function showQuestion10() {
+      document.getElementById("question9-page").classList.remove("active");
+      document.getElementById("question10-page").classList.add("active");
+    }
+
+    function chooseAnswer(movie) {
+      document.getElementById("question10-page").classList.remove("active");
+      document.getElementById("result-page").classList.add("active");
+      document.getElementById("result-title").innerText = movie;
+    }
+
+    function restartQuiz() {
+      document.getElementById("result-page").classList.remove("active");
+      document.getElementById("home-page").classList.add("active");
+    }
+  </script>
+
+</body>
+</html>
